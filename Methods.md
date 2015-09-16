@@ -15,3 +15,5 @@ Welcome to the WhiteScanner wiki!
 [[http://www.disneyresearch.com/project/lightfields/]]
 
 [[http://stackoverflow.com/questions/6570188/3d-model-construction-using-multiple-images-from-multiple-points-kinect]]
+
+[[http://ccwu.me/vsfm/]]
